@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #1d68bd;
+  --color-primary-dark: #0f3c73;
+  --color-navy: #070b14;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8fafc;
+  --color-text-main: #0f172a;
+  --color-text-muted: #64748b;
+}
+
+body {
+  color: var(--color-text-main);
+  background-color: var(--color-surface);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.glow-word {
+  color: var(--color-primary);
+  font-weight: 700;
+}
