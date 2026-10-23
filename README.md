@@ -63,4 +63,4 @@ This repository is for **showcase purposes only**. The underlying source code fo
 
 ---
 
-© 2026 Fahis M / PlaceNet Consultants. All Rights Reserved.
+© 2026 Fahis M. All Rights Reserved.
