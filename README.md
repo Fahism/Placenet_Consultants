@@ -9,7 +9,7 @@
 ## 📸 Demo Gallery
 
 ### 1. Hero & Value Proposition
-A cinematic landing experience featuring interactive portal mode switching, animated keyword micro-interactions, trust badges, and floating quick-connect triggers.
+A cinematic, full-bleed landing experience featuring bold editorial typography, a floating pill navigation bar, direct action CTAs (*Looking to Hire*, *Submit Your CV*, and *Hire a Recruiter*), trust badges, and a floating quick-connect WhatsApp trigger.
 ![Hero & Value Proposition](screenshots/01-hero-section.png)
 
 ### 2. Interactive Evolution Timeline
